@@ -1,0 +1,169 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796523257.786393    7605 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1796523257.916779    7605 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796523262.972704    7605 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2010: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.space          = oneOf(self._space_widths)("space")
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2020: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  )("sym").leaveWhitespace()
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:1984: PyparsingDeprecationWarning: 'setName' deprecated - use 'set_name'
+  val.setName(key)
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:1987: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  val.setParseAction(getattr(self, key))
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2088: PyparsingDeprecationWarning: 'endQuoteChar' argument is deprecated, use 'end_quote_char'
+  p.text = cmd(r"\text", QuotedString('{', '\\', endQuoteChar="}"))
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2146: PyparsingDeprecationWarning: 'unquoteResults' argument is deprecated, use 'unquote_results'
+  p.math_string   = QuotedString('$', '\\', unquoteResults=False)
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+/usr/local/lib/python3.13/dist-packages/pyparsing/util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+SPY: train 2516 days, val 505, test 753
+AAPL: train 2516 days, val 505, test 753
+XOM: train 2516 days, val 505, test 753
+Environment tests passed: reward check, no look ahead, buy and hold check.
+[tune] DQN   lr=0.0001: best val Sharpe +1.045
+[tune] DQN   lr=0.0005: best val Sharpe +0.912
+[tune] PPO-D lr=0.0003: best val Sharpe +1.464
+[tune] PPO-D lr=0.0001: best val Sharpe +1.092
+[tune] PPO-C lr=0.0003: best val Sharpe +1.504
+[tune] PPO-C lr=0.0001: best val Sharpe +0.590
+Chosen learning rates: {'DQN': 0.0001, 'PPO-D': 0.0003, 'PPO-C': 0.0003}
+[main] SPY  DQN   seed 0: test Sharpe -1.127 | return -35.8% | maxDD 37.9% | trades 348 | 3.2 min
+[main] SPY  DQN   seed 1: test Sharpe -0.930 | return -32.7% | maxDD 33.6% | trades 346 | 3.3 min
+[main] SPY  DQN   seed 2: test Sharpe -0.719 | return -26.3% | maxDD 30.9% | trades 331 | 3.3 min
+[main] SPY  PPO-D seed 0: test Sharpe +0.298 | return +9.9% | maxDD 20.7% | trades 169 | 4.3 min
+[main] SPY  PPO-D seed 1: test Sharpe +0.455 | return +18.1% | maxDD 18.2% | trades 149 | 4.3 min
+[main] SPY  PPO-D seed 2: test Sharpe -0.184 | return -8.0% | maxDD 17.3% | trades 360 | 4.3 min
+[main] SPY  PPO-C seed 0: test Sharpe -0.181 | return -9.3% | maxDD 26.4% | trades 434 | 4.1 min
+[main] SPY  PPO-C seed 1: test Sharpe +0.061 | return +0.1% | maxDD 16.3% | trades 450 | 4.0 min
+[main] SPY  PPO-C seed 2: test Sharpe -0.214 | return -10.0% | maxDD 26.0% | trades 485 | 4.1 min
+[main] AAPL DQN   seed 0: test Sharpe +0.661 | return +40.8% | maxDD 20.0% | trades 317 | 3.3 min
+[main] AAPL DQN   seed 1: test Sharpe -0.269 | return -18.5% | maxDD 25.0% | trades 377 | 3.2 min
+[main] AAPL DQN   seed 2: test Sharpe -0.108 | return -10.6% | maxDD 33.0% | trades 385 | 3.3 min
+[main] AAPL PPO-D seed 0: test Sharpe +0.827 | return +62.4% | maxDD 18.4% | trades 237 | 4.3 min
+[main] AAPL PPO-D seed 1: test Sharpe +1.040 | return +82.2% | maxDD 19.3% | trades 287 | 4.3 min
+[main] AAPL PPO-D seed 2: test Sharpe -0.301 | return -24.8% | maxDD 41.4% | trades 197 | 4.3 min
+[main] AAPL PPO-C seed 0: test Sharpe -0.825 | return -15.1% | maxDD 18.0% | trades 487 | 4.1 min
+[main] AAPL PPO-C seed 1: test Sharpe -0.746 | return -28.9% | maxDD 35.2% | trades 588 | 4.1 min
+[main] AAPL PPO-C seed 2: test Sharpe -0.218 | return -7.4% | maxDD 14.8% | trades 628 | 4.1 min
+[main] XOM  DQN   seed 0: test Sharpe -0.506 | return -23.4% | maxDD 35.6% | trades 336 | 3.2 min
+[main] XOM  DQN   seed 1: test Sharpe +0.554 | return +31.2% | maxDD 28.4% | trades 363 | 3.3 min
+[main] XOM  DQN   seed 2: test Sharpe +0.779 | return +46.5% | maxDD 17.2% | trades 371 | 3.4 min
+[main] XOM  PPO-D seed 0: test Sharpe -0.141 | return -14.7% | maxDD 31.5% | trades 336 | 4.3 min
+[main] XOM  PPO-D seed 1: test Sharpe +0.437 | return +22.7% | maxDD 15.3% | trades 239 | 4.3 min
+[main] XOM  PPO-D seed 2: test Sharpe -0.242 | return -19.1% | maxDD 31.1% | trades 183 | 4.3 min
+[main] XOM  PPO-C seed 0: test Sharpe -0.552 | return -9.8% | maxDD 14.1% | trades 563 | 4.1 min
+[main] XOM  PPO-C seed 1: test Sharpe -0.591 | return -6.5% | maxDD 10.3% | trades 435 | 4.1 min
+[main] XOM  PPO-C seed 2: test Sharpe -0.274 | return -9.2% | maxDD 22.4% | trades 503 | 4.1 min
+[ablation] SPY DQN   seed 0: test Sharpe -0.387
+[ablation] SPY DQN   seed 1: test Sharpe -0.763
+[ablation] SPY DQN   seed 2: test Sharpe -0.569
+[ablation] SPY PPO-D seed 0: test Sharpe -0.039
+[ablation] SPY PPO-D seed 1: test Sharpe -0.207
+[ablation] SPY PPO-D seed 2: test Sharpe +0.034
+[ablation] SPY PPO-C seed 0: test Sharpe -0.492
+[ablation] SPY PPO-C seed 1: test Sharpe -0.247
+[ablation] SPY PPO-C seed 2: test Sharpe -0.417
+
+=== Test period 2022-2024 (agents: mean over seeds) ===
+asset     method  cum_return  sharpe  sharpe_std  max_drawdown  volatility  n_trades
+  SPY Buy & Hold       0.281   0.561       0.000         0.245       0.175     1.000
+  SPY  MA 50/200       0.354   0.924       0.000         0.133       0.117     3.000
+  SPY     Random      -0.225  -0.659       0.000         0.287       0.124   375.610
+  SPY        DQN      -0.316  -0.925       0.204         0.341       0.130   341.667
+  SPY      PPO-D       0.066   0.189       0.333         0.187       0.133   226.000
+  SPY      PPO-C      -0.064  -0.111       0.150         0.229       0.124   456.333
+ AAPL Buy & Hold       0.397   0.549       0.000         0.300       0.271     1.000
+ AAPL  MA 50/200      -0.046   0.020       0.000         0.258       0.198     7.000
+ AAPL     Random      -0.182  -0.307       0.000         0.346       0.191   375.610
+ AAPL        DQN       0.039   0.095       0.497         0.260       0.194   359.667
+ AAPL      PPO-D       0.399   0.522       0.720         0.264       0.224   240.333
+ AAPL      PPO-C      -0.171  -0.596       0.330         0.227       0.100   567.667
+  XOM Buy & Hold       0.880   0.914       0.000         0.205       0.272     1.000
+  XOM  MA 50/200       0.381   0.546       0.000         0.305       0.260     5.000
+  XOM     Random      -0.037  -0.025       0.000         0.331       0.193   375.610
+  XOM        DQN       0.181   0.276       0.686         0.271       0.180   356.667
+  XOM      PPO-D      -0.037   0.018       0.366         0.260       0.208   252.667
+  XOM      PPO-C      -0.085  -0.472       0.172         0.156       0.065   500.333
+
+=== By sub period ===
+asset     method    period  return  max_drawdown  sharpe
+  SPY Buy & Hold      2022  -0.187         0.245  -0.739
+  SPY Buy & Hold 2023-2024   0.576         0.100   1.847
+  SPY  MA 50/200      2022  -0.090         0.128  -0.901
+  SPY  MA 50/200 2023-2024   0.487         0.100   1.663
+  SPY        DQN      2022  -0.272         0.288  -1.733
+  SPY        DQN 2023-2024  -0.061         0.127  -0.289
+  SPY      PPO-D      2022  -0.105         0.187  -0.522
+  SPY      PPO-D 2023-2024   0.204         0.101   0.805
+  SPY      PPO-C      2022  -0.191         0.228  -1.095
+  SPY      PPO-C 2023-2024   0.161         0.071   0.932
+ AAPL Buy & Hold      2022  -0.283         0.295  -0.761
+ AAPL Buy & Hold 2023-2024   0.948         0.166   1.664
+ AAPL  MA 50/200      2022  -0.259         0.258  -1.120
+ AAPL  MA 50/200 2023-2024   0.287         0.156   0.825
+ AAPL        DQN      2022  -0.065         0.197  -0.165
+ AAPL        DQN 2023-2024   0.109         0.202   0.314
+ AAPL      PPO-D      2022  -0.139         0.263  -0.477
+ AAPL      PPO-D 2023-2024   0.579         0.181   1.307
+ AAPL      PPO-C      2022  -0.171         0.204  -1.534
+ AAPL      PPO-C 2023-2024  -0.001         0.111   0.082
+  XOM Buy & Hold      2022   0.803         0.205   1.876
+  XOM Buy & Hold 2023-2024   0.043         0.187   0.206
+  XOM  MA 50/200      2022   0.803         0.205   1.876
+  XOM  MA 50/200 2023-2024  -0.234         0.305  -0.569
+  XOM        DQN      2022   0.385         0.152   1.422
+  XOM        DQN 2023-2024  -0.160         0.223  -0.504
+  XOM      PPO-D      2022   0.023         0.206   0.213
+  XOM      PPO-D 2023-2024  -0.064         0.188  -0.146
+  XOM      PPO-C      2022   0.002         0.091  -0.425
+  XOM      PPO-C 2023-2024  -0.084         0.115  -0.843
+
+=== Learning behavior ===
+       steps_to_converge  minutes  val_sharpe  seed_std_test_sharpe
+agent                                                              
+DQN            80000.000    3.281       0.528                 0.462
+PPO-D          67777.778    4.318       1.197                 0.473
+PPO-C          65555.556    4.066       0.931                 0.218
+
+=== Ablation on SPY ===
+                      sharpe  max_drawdown  volatility  n_trades
+agent reward                                                    
+DQN   log return      -0.925         0.341       0.130   341.667
+      risk penalized  -0.573         0.257       0.128   338.667
+PPO-C log return      -0.111         0.229       0.124   456.333
+      risk penalized  -0.385         0.196       0.097   394.667
+PPO-D log return       0.189         0.187       0.133   226.000
+      risk penalized  -0.070         0.210       0.125   237.333
+
+=== Welch t tests on per seed test Sharpe ===
+SPY  DQN vs PPO-D    t=-4.94 p=0.012
+SPY  DQN vs PPO-C    t=-5.56 p=0.007
+SPY  PPO-D vs PPO-C  t=1.43 p=0.256
+AAPL DQN vs PPO-D    t=-0.85 p=0.451
+AAPL DQN vs PPO-C    t=2.01 p=0.126
+AAPL PPO-D vs PPO-C  t=2.44 p=0.098
+XOM  DQN vs PPO-D    t=0.57 p=0.606
+XOM  DQN vs PPO-C    t=1.83 p=0.194
+XOM  PPO-D vs PPO-C  t=2.1 p=0.132
+
+=== Hypotheses ===
+H1: NOT supported (an agent beat MA and random on ['AAPL'])
+H2: NOT supported (smaller 2022 drawdown on SPY/AAPL: [False, True]; similar or lower 2023-24 return: [True, True])
+H3: NOT supported (steps to 90% of best val Sharpe: DQN 80000, PPO-D 67778)
+H4: NOT supported (std of test Sharpe across seeds: PPO-D 0.473, DQN 0.462)
+H5: NOT supported (trades {'DQN': 352.7, 'PPO-D': 239.7, 'PPO-C': 508.1}, volatility {'DQN': 0.168, 'PPO-D': 0.189, 'PPO-C': 0.097})
+
+All done in 156.0 minutes. Outputs are in 'results/'.
